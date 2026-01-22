@@ -1,0 +1,77 @@
+#Ibarra
+#Lab 8A
+
+def celcalc_function():
+        y = int(input(print("Enter the current temperature in Fahrenheit.\n")))
+        celsius = (y-32)*(5/9)
+        print("The temperature in celsius is",celsius)
+
+def pizza_size(): 
+	r = int(input("How big do you want your pizza? Enter the radius in inches \n"))
+	pizza_area = 3.14*(r**2)
+	if (pizza_area < 50): 
+		print("This pizza is small, we might have to order 2")
+	elif ((pizza_area >=50) and (pizza_area <= 200)): 
+		print("I think we can eat this pizza between the two of us") 
+	elif (pizza_area > 200 ):
+		print("We might need more people to eat this pizza") 
+
+
+name = input(print("Hello, please enter your name."))
+
+print("Menu Options for Today:\n")
+
+print("Option 1.\n")
+
+print("Option 2.\n")
+
+print("Option 3.\n")
+
+print ("Option 4.\n")
+
+print ("Option 5.\n")
+
+print ("Option 6.\n")
+
+x = int(input(print("Pick an option 1-6.\n")))
+
+while (x not in range(1,7)):
+        x = int(input(print("Please enter 1, 2, 3, 4, 5, or 6.\n")))
+
+if(x == 1):
+        print("Why should you never trust an atom?\n")
+        print("because they make up everything!\n")
+
+elif(x == 2):
+        for i in range(15):
+                print(name)
+elif(x == 3):
+        y = int(input(print("Enter a number.\n")))
+        for i in range(y):
+                print("Where there is love there is life.<3")
+elif(x == 4):
+        print("Welcome to the guessing game!\n")
+        x = 0
+        while (x!=25):
+                x = float(input("Guess my number if you dare!It is between 0-100.\n"))
+                if (x>=0) and (x<25):
+                        print("Your guess is too low, try again.")
+                elif(x>=25) and (x<=100):
+                        print("Your guess is to high, try again.")
+                elif(x==25):
+                        print("You guess correctly! I would go buy a lottery ticket!")
+                else:
+                        print("Out of range, please enter a number between 0-100")
+
+elif(x == 5):
+        celcalc_function()
+
+elif(x == 6):
+	i = 10 
+	while ( i not in range(3)):
+		i = int(input("Are you hungry? Enter 1 for yes or 2 for no"))
+	if (i == 2): 
+		print("Fine, I am going to go order pizza for myself, bye!")
+	elif ( i == 1): 
+		pizza_size()
+
